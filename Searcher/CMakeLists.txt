@@ -24,3 +24,9 @@ target_link_libraries(Searcher PRIVATE
     Qt5::Gui
     Qt5::Widgets
 )
+
+add_custom_command(TARGET Searcher POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_if_different
+    "${CMAKE_SOURCE_DIR}/config.ini"
+    "$<TARGET_FILE_DIR:Searcher>/config.ini"
+)
