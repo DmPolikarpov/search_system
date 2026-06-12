@@ -1,4 +1,4 @@
-find_package(Qt5 COMPONENTS Core REQUIRED)
+find_package(Qt5 COMPONENTS Core Sql REQUIRED)
 
 set(SOURCES
     main.cpp
@@ -8,6 +8,7 @@ add_executable(Indexer ${SOURCES})
 
 target_link_libraries(Indexer PRIVATE
     Qt5::Core
+    Qt5::Sql
 )
 
 add_custom_command(TARGET Indexer POST_BUILD
