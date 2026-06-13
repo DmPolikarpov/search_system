@@ -1,0 +1,134 @@
+/* base styles */
+QWidget {
+    background-color: #0A0F1D;
+    color: #E2E8F0;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    font-size: 14px;
+}
+
+/* tabs */
+QTabWidget::pane {
+    border: 1px solid #1E293B;
+    background-color: #0F172A;
+    border-radius: 8px;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background-color: #0F172A;
+    color: #94A3B8;
+    border: 1px solid #1E293B;
+    font-size: 12px;
+    padding: 12px 24px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-right: 4px;
+}
+
+QTabBar::tab:hover {
+    background-color: #1E293B;
+    color: #F8FAFC;
+}
+
+QTabBar::tab:selected {
+    background-color: #1D4ED8; /* Vivid blue accent */
+    color: #FFFFFF;
+    border-bottom-color: #1D4ED8;
+    font-weight: bold;
+}
+
+/* search bar */
+QLineEdit {
+    background-color: #1E293B;
+    border: 2px solid #334155;
+    border-radius: 6px;
+    padding: 8px 14px;
+    color: #F8FAFC;
+    selection-background-color: #2563EB;
+}
+
+QLineEdit:focus {
+    border: 2px solid #3B82F6; /* Glow effect on focus */
+    background-color: #0F172A;
+}
+
+/* buttons */
+QPushButton {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 20px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #1D4ED8;
+}
+
+QPushButton:pressed {
+    background-color: #1E40AF;
+}
+
+QPushButton:disabled {
+    background-color: #334155;
+    color: #64748B;
+    border: 1px solid #475569;
+}
+
+/* list */
+QListWidget {
+    background-color: #0F172A;
+    border: 1px solid #1E293B;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+QListWidget::item {
+    padding: 10px;
+    border-bottom: 1px solid #1E293B;
+    color: #E2E8F0;
+}
+
+QListWidget::item:hover {
+    background-color: #1E293B;
+    border-radius: 4px;
+}
+
+/* table */
+QTableWidget {
+    background-color: #0F172A;
+    border: 1px solid #1E293B;
+    gridline-color: #1E293B;
+    border-radius: 6px;
+}
+
+QHeaderView::section {
+    background-color: #1E293B;
+    color: #94A3B8;
+    padding: 8px;
+    font-weight: bold;
+    border: 1px solid #0F172A;
+}
+
+QTableCornerButton::section {
+    background-color: #1E293B;
+    border: 1px solid #0F172A;
+}
+
+/* scrollbar */
+QScrollBar:vertical {
+    background-color: #0A0F1D;
+    width: 12px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #334155;
+    min-height: 20px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #475569;
+}
