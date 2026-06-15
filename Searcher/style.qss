@@ -38,6 +38,11 @@ QTabBar::tab:selected {
 }
 
 /* search bar */
+QGroupBox {
+    border: 1px solid #1E293B;
+    border-radius: 6px;
+}
+
 QLineEdit {
     background-color: #1E293B;
     border: 2px solid #334155;
